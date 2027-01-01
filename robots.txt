@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Point search engines to your sitemap
+Sitemap: https://markaz-abdullah-al-islami.vercel.app/sitemap.xml

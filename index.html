@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مرکز عبداللہ الاسلامی قصور | جامعہ عبداللہ الاسلامی — قرآن و حدیث کی تعلیم</title>
+    <meta name="description" content="مرکز عبداللہ الاسلامی (جامعہ عبداللہ الاسلامی قصور) منہج سلف صالحین کے مطابق درس نظامی، حفظ القرآن، دورۃ الافتاء والقضاء اور دفاع صحیح بخاری کورسز فراہم کرنے والا باقاعدہ رجسٹرڈ ادارہ ہے۔">
+    <meta name="keywords" content="مرکز عبداللہ الاسلامی, جامعہ عبداللہ الاسلامی قصور, درس نظامی, حفظ القرآن, مفتی کورس, دفاع صحیح بخاری, منہج سلف, BIE 270/4321">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://markaz-abdullah-al-islami.vercel.app/">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="مرکز عبداللہ الاسلامی قصور | جامعہ عبداللہ الاسلامی">
+    <meta property="og:description" content="منہج سلف صالحین کے مطابق قرآن و حدیث کی روشنی پھیلانے والا ممتاز دینی تعلیمی ادارہ۔">
+    <meta property="og:url" content="https://markaz-abdullah-al-islami.vercel.app/">
+    <meta property="og:image" content="https://markaz-abdullah-al-islami.vercel.app/assets/logo.png">
+
+    <!-- Fonts: Arabic (Amiri) + Urdu (Gulzar & Noto Nastaliq Urdu + Local JameelNoori) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Gulzar&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JSON-LD Schema Markup for Search Engine Visibility -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "Markaz Abdullah Al Islami (جامعہ عبداللہ الاسلامی قصور)",
+      "url": "https://markaz-abdullah-al-islami.vercel.app/",
+      "logo": "https://markaz-abdullah-al-islami.vercel.app/assets/logo.png",
+      "sameAs": [
+        "https://youtube.com/@markazabdullahalislami"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Kasur",
+        "addressRegion": "Punjab",
+        "addressCountry": "PK"
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "Mufti Hafiz Tanzeel-ur-Rehman Chatvi"
+      },
+      "identifier": "16152/687-DGRE/MOFEPT"
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Loading Screen with Progress Bar & Wipe-Out -->
+    <div id="loader-overlay" aria-live="polite">
+        <img src="assets/logo.png" alt="لوگو مرکز عبداللہ الاسلامی" class="loader-logo">
+        <div class="loader-title">مرکز عبداللہ الاسلامی قصور</div>
+        <div class="loader-subtitle">منہج سلف صالحین کے مطابق قرآن و حدیث کی تعلیم</div>
+        <div class="progress-track">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <div class="progress-text" id="progress-text">0%</div>
+    </div>
+
+    <!-- Top Announcement Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <span class="top-bar-msg">منہج سلف صالحین کے مطابق قرآن و حدیث کی روشنی پھیلانے کا عزم</span>
+            <span>الحاق: BIE 270/4321 | رجسٹریشن: <span class="ltr-text">16152/687-DGRE/MOFEPT</span></span>
+        </div>
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="site-header" id="site-header">
+        <div class="container navbar">
+            <a href="index.html" class="brand">
+                <img src="assets/logo.png" alt="مرکز عبداللہ الاسلامی لوگو" class="brand-logo" width="56" height="56">
+                <div class="brand-text">
+                    <h1>مرکز عبداللہ الاسلامی</h1>
+                    <span>جامعہ عبداللہ الاسلامی قصور</span>
+                </div>
+            </a>
+
+            <nav class="nav-links" aria-label="مین نیویگیشن">
+                <a href="index.html" class="active">ہوم</a>
+                <a href="about.html">ہمارے بارے میں</a>
+                <a href="events.html">تقاریب</a>
+                <a href="contact.html">رابطہ و فتویٰ</a>
+                <a href="donation.html" class="btn btn-gold nav-donate-btn">تعاون کیجیے</a>
+            </nav>
+
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="مینو کھولیں">☰</button>
+        </div>
+    </header>
+
+    <!-- Mobile Side Navigation Drawer -->
+    <div class="mobile-nav-backdrop" id="mobile-nav-backdrop"></div>
+    <aside class="mobile-side-nav" id="mobile-side-nav" aria-label="موبائل مینو">
+        <div class="mobile-nav-header">
+            <div style="display:flex;align-items:center;gap:0.6rem;">
+                <img src="assets/logo.png" alt="لوگو" style="width:40px;height:40px;border-radius:50%;background:#fff;padding:2px;">
+                <strong>مرکز عبداللہ الاسلامی</strong>
+            </div>
+            <button class="mobile-nav-close" id="mobile-nav-close" aria-label="مینو بند کریں">✕</button>
+        </div>
+        <a href="index.html" class="active">ہوم</a>
+        <a href="about.html">ہمارے بارے میں</a>
+        <a href="events.html">تقاریب</a>
+        <a href="contact.html">رابطہ و فتویٰ</a>
+        <a href="donation.html">تعاون کیجیے</a>
+        <a href="privacy-policy.html">پرائیویسی پالیسی</a>
+        <a href="terms.html">شرائط و ضوابط</a>
+    </aside>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-inner">
+            <div class="hero-badge">جامعہ عبداللہ الاسلامی قصور دینی و علمی مرکز</div>
+
+            <p class="quran-ayat" lang="ar" dir="rtl">
+                وَ مَا کَانَ الۡمُؤۡمِنُوۡنَ لِیَنۡفِرُوۡا کَآفَّۃً ؕ فَلَوۡ لَا نَفَرَ مِنۡ کُلِّ فِرۡقَۃٍ مِّنۡہُمۡ طَآئِفَۃٌ لِّیَتَفَقَّہُوۡا فِی الدِّیۡنِ وَ لِیُنۡذِرُوۡا قَوۡمَہُمۡ اِذَا رَجَعُوۡۤا اِلَیۡہِمۡ لَعَلَّہُمۡ یَحۡذَرُوۡنَ ﴿۱۲۲﴾
+            </p>
+
+            <p class="ayat-translation">
+                اور ممکن نہیں کہ مومن سب کے سب نکل جائیں، سو ان کے ہر گروہ میں سے کچھ لوگ کیوں نہ نکلے، تاکہ وہ دین میں سمجھ حاصل کریں اور تاکہ وہ اپنی قوم کو ڈرائیں، جب ان کی طرف واپس جائیں، تاکہ وہ بچ جائیں۔ [سورۃ التوبہ: 122]
+            </p>
+
+            <div class="hero-actions">
+                <a href="#courses" class="btn btn-gold">کورسز دیکھیں</a>
+                <a href="donation.html" class="btn btn-outline">ادارے کا تعاون کریں</a>
+                <a href="contact.html" class="btn btn-outline">مستند فتویٰ حاصل کیجیے</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mudeer's Message -->
+    <section class="section">
+        <div class="container reveal">
+            <div class="mudeer-card">
+                <span class="mudeer-badge">پیغامِ مدیرِ جامعہ</span>
+                <p class="mudeer-quote">
+                    ”ہمارا مقصد محض تعلیم نہیں، بلکہ قرآن و سنت کی روشنی کو ہر گھر تک پہنچانا اور نئی نسل کو علمِ دین سے آراستہ کرنا ہے۔ اللہ تعالیٰ کی رضا کے لیے ہمارے ادارے میں طلباء و طالبات کے لیے حفظِ قرآن، تجوید، مکمل درسِ نظامی، تفسیر، حدیث، فقہ، منطق، بلاغت، تخصص فی الافتاء (مفتی کورس)، دفاعِ صحیح بخاری، دفاعِ حدیث اور دورۂ احکام الحدیث سمیت متعدد علمی و دعوتی کورسز کا اہتمام کیا جاتا ہے۔“
+                </p>
+                <div class="mudeer-author">
+                   مفتی حافظ تنزیل الرحمٰن چھتوی (مدیر جامعہ عبداللہ الاسلامی قصور)
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- KPIs / Institutional Highlights -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="kpi-grid reveal">
+                <div class="kpi-card">
+                    <div class="kpi-number">6</div>
+                    <div class="kpi-label">بورڈ پوزیشنز (طلبہ کی نمایاں کارکردگی)</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-number">4</div>
+                    <div class="kpi-label">مستند دینی و تخصصی کورسز</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-number">BIE</div>
+                    <div class="kpi-label">حکومتِ پاکستان سے رجسٹرڈ و منسلک</div>
+                </div>
+                <div class="kpi-card">
+                    <div class="kpi-number">آسانی</div>
+                    <div class="kpi-label">ملازمت و یونیورسٹی طلبہ کے لیے سہولت</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="section section-alt" id="courses">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>ہمارے تعلیمی کورسز</h2>
+                <p>طلباء اور علماء کو مختلف اسلامی علوم اور شریعت کے شعبوں میں معیاری تعلیم فراہم کرنے والا ایک ممتاز ادارہ ہے۔</p>
+            </div>
+
+            <div class="courses-grid reveal">
+                <!-- Course 1 -->
+                <article class="course-card">
+                    <div>
+                        <h3>درس نظامی</h3>
+                        <p>جامعہ عبداللہ الاسلامی میں درسِ نظامی کا معیاری نصاب پڑھایا جاتا ہے جس میں قرآن، حدیث، فقہ، تفسیر، اور اصولِ فقہ جیسے مضامین شامل ہیں۔</p>
+                        <ul class="course-meta">
+                            <li><strong>مدتِ کورس:</strong> تقریبا 6 سال</li>
+                            <li><strong>بنیادی علم:</strong> ناظرہ قرآن ، اردو پڑھ سکتا ہو اور عربی گرائمر کا بنیادی علم</li>
+                            <li><strong>سند / ڈگری:</strong>HEC / وفاق سے منظور شدہ معیار کے مطابق</li>
+                        </ul>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary">رابطہ کیجیے</a>
+                </article>
+
+                <!-- Course 2 -->
+                <article class="course-card">
+                    <div>
+                        <h3>حفظ القرآن اور تجوید</h3>
+                        <p>حفظ القرآن پروگرام اور تجوید و اتقان</p>
+                        <ul class="course-meta">
+                            <li><strong>مدتِ کورس:</strong> طالب علم کی استعداد کے مطابق</li>
+                            <li><strong>بنیادی علم:</strong> نورانی قاعدہ و درست مخارج</li>
+                            <li><strong>سند :</strong> باقاعدہ تکمیلی سرٹیفکیٹ </li>
+                        </ul>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary">رابطہ کیجیے</a>
+                </article>
+
+                <!-- Course 3 -->
+                <article class="course-card">
+                    <div>
+                        <h3>دورۃ الافتاء والقضاء</h3>
+                        <p>یہ کورس ان علماء کے لیے جو فقہ اسلامی میں مہارت حاصل کرکے فتاویٰ دینے اور اسلامی عدالتوں میں فیصلے کرنے کی صلاحیت حاصل کرنا چاہتے ہیں۔</p>
+                        <ul class="course-meta">
+                            <li><strong>مدتِ کورس:</strong> 1 سالہ</li>
+                            <li><strong>بنیادی علم:</strong> درس نظامی کی تکمیل ، فقہ و اصولِ فقہ کا علم</li>
+                            <li><strong>سند / ڈگری:</strong> مستند ایچ ای سی سے وفاق کی ڈگری کے حصول کے لیے رابطہ کیجیے</li>
+                        </ul>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary">مستند فتویٰ حاصل کیجیے</a>
+                </article>
+
+                <!-- Course 4 -->
+                <article class="course-card">
+                    <div>
+                        <h3>دفاع صحیح بخاری کورس</h3>
+                        <p>منکرینِ حدیث کے علمی رد کے لیے خصوصی تربیتی کورس</p>
+                        <ul class="course-meta">
+                            <li><strong>مدتِ کورس:</strong> خصوصی سیشن / ورکشاپ سیریز</li>
+                            <li><strong>بنیادی علم:</strong> عمومی دینی سمجھ بوجھ</li>
+                            <li><strong>سند / ڈگری:</strong> تکمیلی سرٹیفکیٹ برائے دفاعِ سنت</li>
+                        </ul>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary">تفصیلات کے لیے رابطہ</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Projects & Trust Section -->
+    <section class="section">
+        <div class="container reveal">
+            <div class="section-header">
+                <h2>مشاريع، خدمات اور طلبہ کی کارکردگی</h2>
+                <p>ہم ان طلبہ کی بھی خدمت کر رہے ہیں جن کے پاس یونیورسٹی کی تعلیم یا روزگار کی مصروفیات کے باعث مکمل وقت نہیں ہوتا۔</p>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>دارالافتاء و علمی تحقیق</h3>
+                    <p>مستند فتویٰ حاصل کیجیے — روزمرہ معاشرتی، معاشی اور عائلی مسائل کا شرعی حل مفتی حافظ تنزیل الرحمٰن چھتوی کی نگرانی میں۔</p>
+                </div>
+                <div class="info-card">
+                    <h3>6 بورڈ پوزیشنز</h3>
+                    <p>ہمارے ادارے کے طلباء نے وفاق بورڈ میں نمایاں کامیابی حاصل کرتے ہوئے 6 بورڈ پوزیشنز اپنے نام کیں۔</p>
+                </div>
+                <div class="info-card">
+                    <h3>ڈیجیٹل چینلز </h3>
+                    <p>دروس، خطبات اور علمی نشستوں کی ریکارڈنگ اور نشریات تاکہ دنیا بھر کے لوگ منہج سلف سے مستفید ہو سکیں۔</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Home Donation Box -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container reveal">
+            <div class="donation-cta-box">
+                <h2>علمِ قرآن و سنت کی روشنی کے لیے تعاون کیجیے</h2>
+                <p>
+                    ہمیں مالی تعاون کی ضرورت ہے؛ براہِ کرم قرآن و سنت کی روشنی پھیلانے اور نئی نسل کو منور کرنے کے لیے ہمارا ساتھ دیں۔ آپ کا ہر عطیہ صدقہ جاریہ اور دینی تعمیرات کا حصہ بنتا ہے۔
+                </p>
+                <a href="donation.html" class="btn btn-gold">ابھی عطیہ / تعاون کریں</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Direct YouTube Video Section -->
+<section class="section" id="youtube-section">
+    <div class="container reveal">
+        <div class="section-header">
+            <h2>منتخب ویڈیوز</h2>
+        </div>
+
+        <div class="info-grid">
+            <article class="info-card" style="padding:0.75rem;">
+                <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:var(--radius-sm);">
+                    <iframe src="https://www.youtube.com/watch?v=P1XdhffIuPw"
+                            title="منتخب درس 1 - مرکز عبداللہ الاسلامی"
+                            loading="lazy"
+                            style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
+                            allowfullscreen></iframe>
+                </div>
+                <h3 class="mt-1" style="font-size:1.1rem;padding:0 0.4rem;">فرشتے کو تھپڑ مارنے پر اعتراضات کا جائزہ</h3>
+            </article>
+
+            <article class="info-card" style="padding:0.75rem;">
+                <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:var(--radius-sm);">
+                    <iframe src="https://youtu.be/xaw99nhjWUc?si=wCSsdrOJdcs1T7Ab"
+                            title="منتخب درس 2 - مرکز عبداللہ الاسلامی"
+                            loading="lazy"
+                            style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
+                            allowfullscreen></iframe>
+                </div>
+                <h3 class="mt-1" style="font-size:1.1rem;padding:0 0.4rem;">مفتی کورس سے متعلق تاثرات</h3>
+            </article>
+
+            <article class="info-card" style="padding:0.75rem;">
+                <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:var(--radius-sm);">
+                    <iframe src="https://youtu.be/6pslgX_kv1g"
+                            title="منتخب درس 3 - مرکز عبداللہ الاسلامی"
+                            loading="lazy"
+                            style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
+                            allowfullscreen></iframe>
+                </div>
+                <h3 class="mt-1" style="font-size:1.1rem;padding:0 0.4rem;">مسجد نبوی ﷺ کی زیارت</h3>
+            </article>
+        </div>
+
+        <div class="text-center mt-2">
+            <a href="https://youtube.com/@markazabdullahalislami" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+                 یوٹیوب چینل دیکھیں
+            </a>
+        </div>
+    </div>
+</section>
+
+
+<!-- FAQ Section -->
+<section class="section section-alt" id="faq">
+    <div class="container reveal">
+        <div class="section-header">
+            <h2>اکثر پوچھے جانے والے سوالات (FAQ)</h2>
+            <p>داخلہ، کورسز، الحاق، فتویٰ اور عطیات کی رسید سے متعلق فوری رہنمائی</p>
+        </div>
+
+        <div class="info-grid" style="grid-template-columns:1fr;max-width:920px;margin:0 auto;gap:1rem;">
+            <details class="info-card" open style="border-right:4px solid var(--accent);">
+                <summary style="cursor:pointer;font-weight:700;color:var(--primary-dark);font-size:1.15rem;list-style:none;">
+                    مرکز عبداللہ الاسلامی کون سے کورسز کرواتا ہے؟
+                </summary>
+                <p class="mt-1" style="color:var(--text-muted);">
+                    ادارے میں <strong>درس نظامی</strong>، <strong>حفظ القرآن اور تجوید</strong>، <strong>دورۃ الافتاء والقضاء</strong> اور <strong>دفاع صحیح بخاری کورس</strong> پڑھائے جاتے ہیں۔
+                </p>
+            </details>
+
+            <details class="info-card" style="border-right:4px solid var(--primary);">
+                <summary style="cursor:pointer;font-weight:700;color:var(--primary-dark);font-size:1.15rem;list-style:none;">
+                    کیا یونیورسٹی کے طلبہ یا ملازمت پیشہ افراد بھی داخلہ لے سکتے ہیں؟
+                </summary>
+                <p class="mt-1" style="color:var(--text-muted);">
+                    جی ہاں۔ باقاعدہ طلبہ کے ساتھ ساتھ ایسے افراد بھی رہنمائی اور کورسز سے فائدہ اٹھا سکتے ہیں جن کے لیے روزمرہ مصروفیات کے باعث روایتی اوقات میں مکمل حاضری مشکل ہوتی ہے۔
+                </p>
+            </details>
+
+            <details class="info-card" style="border-right:4px solid var(--primary);">
+                <summary style="cursor:pointer;font-weight:700;color:var(--primary-dark);font-size:1.15rem;list-style:none;">
+                    مفتی حافظ تنزیل الرحمٰن چھتوی سے فتویٰ یا رہنمائی کیسے حاصل کریں؟
+                </summary>
+                <p class="mt-1" style="color:var(--text-muted);">
+                    آپ <a href="contact.html">رابطہ و فتویٰ</a> صفحے کے ذریعے سے پیغام بھیج سکتے ہیں
+                </p>
+            </details>
+
+            <details class="info-card" style="border-right:4px solid var(--accent);">
+                <summary style="cursor:pointer;font-weight:700;color:var(--primary-dark);font-size:1.15rem;list-style:none;">
+                    زکوٰۃ یا صدقہ دینے کے بعد آفیشل رسید کیسے ملے گی؟
+                </summary>
+                <p class="mt-1" style="color:var(--text-muted);">
+                    <a href="donation.html" style="color:var(--primary-light);font-weight:700;text-decoration:underline;">تعاون و عطیات</a> صفحے پر اکاؤنٹ نمبر کاپی کریں، پری سلیکشن PDF تیار کریں اور ادائیگی کے اسکرین شاٹ کے ساتھ ثبوت واٹس ایپ پر بھیج کر آفیشل رسید حاصل کریں۔
+                </p>
+            </details>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Testimonials Infinite Carousel -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>طلباء کے تاثرات</h2>
+                <p>ہمارے مختلف کورسز سے مستفید ہونے والے طلبہ اور فارغ التحصیل علماء کی رائے۔</p>
+            </div>
+        </div>
+
+        <div class="testimonials-wrapper">
+            <div class="testimonials-track" id="testimonials-track">
+                <!-- Populated dynamically by js/main.js from testimonials of jamia.docx -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>مرکز عبداللہ الاسلامی</h3>
+                    <p>جامعہ عبداللہ الاسلامی  گاؤں کھارا، قصور، پاکستان</p>
+                </div>
+                <div class="footer-col">
+                    <h3>اہم صفحات</h3>
+                    <a href="index.html">ہوم</a>
+                    <a href="about.html">ہمارے بارے میں</a>
+                    <a href="events.html">تقاریب</a>
+                    <a href="donation.html">تعاون کیجیے</a>
+                    <a href="contact.html">رابطہ و فتویٰ</a>
+                </div>
+                <div class="footer-col">
+                    <h3>قانونی و الحاق</h3>
+                    <a href="privacy-policy.html">پرائیویسی پالیسی</a>
+                    <a href="terms.html">شرائط و ضوابط</a>
+                    <p class="mt-1">16152/687-DGRE/MOFEPT</span></p>
+                </div>
+                <div class="footer-col">
+                    <h3>رابطہ</h3>
+                    <a href="wa.me/+923055692349"><p class="mt-1">واٹس ایپ <span class="ltr-text"></span></p></a>
+                    <a href="https://youtube.com/@markazabdullahalislami" target="_blank" rel="noopener noreferrer"> یوٹیوب چینل</a>
+                    <a href="https://www.facebook.com/p/Markaz-Abdullah-Al-Islami-61572953795620/" target="_blank" rel="noopener noreferrer">
+                       <b>فیس بک </b>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">مرکز عبداللہ الاسلامی قصور۔ جملہ حقوق محفوظ ہیں۔</div>
+        </div>
+    </footer>
+
+    <!-- 5-Second Donation Notification Popup -->
+    <div class="popup-overlay" id="donation-popup" role="dialog" aria-modal="true" aria-labelledby="donation-popup-title">
+        <div class="popup-box">
+            <button class="popup-close" id="donation-popup-close" aria-label="بند کریں">✕</button>
+            <h3 id="donation-popup-title" style="color:var(--primary-dark);font-size:1.5rem;margin-bottom:0.5rem;">
+                ہمیں آپ کے تعاون کی ضرورت ہے
+            </h3>
+            <p style="color:var(--text-muted);">
+                قرآن و سنت کی تعلیم اور طلبہ کی کفالت کے لیے براہِ کرم صدقہ و عطیہ دے کر ہمارا ساتھ دیں۔
+            </p>
+
+            <div class="popup-hadith">
+                <p><strong>“صدقہ دینے سے مال کم نہیں ہوتا”</strong> (صحیح مسلم: 2588)</p>
+                <p class="mt-1"><strong>“اور جہنم کی آگ سے بچو، خواہ کھجور کا ایک ٹکڑا ہی دے کر بچو”</strong> (صحیح بخاری: 1417)</p>
+            </div>
+
+            <a href="donation.html" class="btn btn-gold" style="width:100%;">عطیہ کے صفحے پر جائیں</a>
+        </div>
+    </div>
+
+    <!-- Random Student Enrollment Notification (WhatsApp-style side toast) -->
+    <div class="student-toast" id="student-toast" role="status" aria-live="polite">
+        <button class="toast-close" id="student-toast-close" aria-label="نوٹیفکیشن بند کریں">✕</button>
+        <div class="toast-icon">✓</div>
+        <div class="toast-content" id="student-toast-text"></div>
+    </div>
+
+    <!-- Floating WhatsApp Widget (Bottom Right) -->
+    <a href="https://wa.me/+923055692349" id="whatsapp-widget" class="whatsapp-widget" aria-label="واٹس ایپ پر رابطہ کریں">
+        💬
+    </a>
+
+    <script src="js/main.js"></script>
+    <script src="js/daily-hadith.js"></script>
+</body>
+</html>
